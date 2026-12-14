@@ -71,3 +71,6 @@ python training/convert_tflite.py
 ## Kredit
 - Dataset: Lalaworkspace, *Stationery* (Roboflow Universe), CC BY 4.0
 - Model: Ultralytics YOLO11
+
+## Unduh Aplikasi
+[Unduh APK (app-debug.apk)](https://github.com/7defvi/uas-deteksi-alat-tulis/releases)
