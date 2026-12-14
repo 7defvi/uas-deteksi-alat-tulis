@@ -1,0 +1,4 @@
+eraser
+pencil
+pencil sharpener
+ruler

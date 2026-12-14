@@ -1,0 +1,18 @@
+# Android
+build/
+.gradle/
+.idea/
+local.properties
+*.iml
+captures/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Dataset dan hasil training besar (tautan dataset ada di README)
+Stationery*/
+datasets/
+runs/
+*.zip
